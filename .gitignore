@@ -1,0 +1,14 @@
+# Course material — large, not ours to redistribute
+refs/
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# C++
+cpp/build/
+
+# macOS
+.DS_Store
