@@ -1,23 +1,40 @@
 # Worklist
 
-English `00`-`26` are done (27 notebooks), plus `cpp/` and 40 files in `shared/cfphys/`.
+English `00`-`27` are done (28 notebooks), plus `cpp/` and 41 files in `shared/cfphys/`.
 Czech is done to `09` (10 notebooks). Per Loghi's redirect, all English notebooks come
 first, then the Czech translations. What is left:
 
 ## Czech translations
-- [ ] `10`-`26`. `check_parity.py` enforces identical
+- [ ] `10`-`27`. `check_parity.py` enforces identical
       filename sets, cell layouts and byte-identical code cells; only prose differs.
       Terminology comes from `refs/PF2/discr_cz.pdf` and `cfd_cz.pdf`, not invented. For
       `22`-`26` the Czech terms are in `refs/2025/lekce10.pptx` and `lekce11.pptx`, which
       are already in Czech (variogram, akvizicni funkce, preuceni, ...).
 
-## Wave 7 — wiring
-- [ ] Fill in `INDEX.md` and `references.md` for every notebook
-- [ ] Check every cross-reference between notebooks actually resolves
+## Wave 8 — cell-centred hydrodynamics (done)
+- [x] `27_cell_centred_hydro` + `shared/cfphys/hydro/cch.py`. Closes state-exam Q10, which
+      asks for "staggered **a cell-centered**" and which `18` only half answered. Acoustic
+      (Dukowicz) nodal solver, total-energy formulation, no artificial viscosity.
+      Measured against `18` region by region: 0.9x at the shock (CCH wins), 7.1x in the
+      rarefaction fan, 4.8x overall. Wired into `INDEX.md`, `references.md` and `18` §8.
+- Not implemented, and the notebook says so: limited linear reconstruction before the nodal
+  solve, which is what makes production CCH second order. Exercise 2 of `27`.
+- The negative-internal-energy failure that total-energy formulations are known for did
+  **not** reproduce in 1D, even at rho=1e-6 with u=+-20. `27` §7b reports that honestly
+  rather than manufacturing it; it belongs to 2D and to less dissipative nodal solvers.
+
+## Wave 7 — wiring (done)
+- [x] `INDEX.md`: all 12 state-exam questions mapped, with per-question section pointers.
+      Verified by script: every section reference resolves against the actual headings.
+- [x] `references.md`: 00-26 covered. It is now a *map* of which `refs/` material each
+      notebook draws on; the full citation list lives in each notebook's own §10 so the
+      two cannot drift.
+- [x] Cross-references: 48 sectioned notebook-to-notebook references, 144 distinct links,
+      all resolve. Only `00` is uncited, which is right for an entry point.
 
 ## Open
-- [ ] `INDEX.md` has no state-exam section yet — the 12-question list for "Metody počítačové
-      fyziky" needs pasting in before it can be mapped.
+- nothing blocking. The state-exam list is mapped in `INDEX.md` and every question has an
+  answer.
 
 ## Later
 - `23` needs torch and takes ~2.5 min to build; `26` is similar. If the full-tree build gets

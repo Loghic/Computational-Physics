@@ -29,14 +29,19 @@ Original source of the PF2 material: <http://kfe.fjfi.cvut.cz/~kucharik/edu/PF2/
 
 ## Per notebook
 
+This table is a **map**: which of the material above each notebook draws on. The full
+citation list for a notebook — papers, page numbers, book sections — is its own §10, which
+is where that detail is maintained. Nothing is duplicated here that would drift.
+
 | # | Notebook | Sources |
 |---|---|---|
-| 01 | math_toolkit ✓ | Scherer ch. 1, 3, 12.1, 12.2.2; `PF2/discr.pdf` pp. 1–4; `Literatura/Úvod do počítačových simulací.pdf` |
-| 02 | mechanics_statphys ✓ | Stickler, MD and statistical-mechanics chapters; Scherer ch. 16 |
-| 03 | fields_continuum ✓ | `PF2/main.pdf` pp. 3–8; `PF2/cfd.pdf` |
-| 04 | compiled_vs_interpreted ✓ | `PF2/intro.pdf`; `PF2/cfd.pdf` ("Programming Languages"); <http://kfe.fjfi.cvut.cz/~kucharik/edu/UNIX/> |
-| 05 | chaos_nonlinear ✓ | Scherer ch. 22.1 (§22.1.1–22.1.5); Feigenbaum, J. Stat. Phys. 19 (1978) 25; Lorenz, J. Atmos. Sci. 20 (1963) 130 |
-| 06 | md_potentials_verlet ✓ | Scherer §13.11, §15.2, §16.1; Stickler MD ch.; `2025/lekce2.pptx`; `Literatura/MD1final.pdf`, `MD2final.pdf`, *Molecular Simulations: Fundamentals and Practice*; `2025/Priklady/LJMD.ipynb`, `Verlet.ipynb` |
+| 00 | start_here | — orientation only; the `uv` / macOS `.pth` note is from this project's own setup |
+| 01 | math_toolkit | Scherer ch. 1, 3, 12.1, 12.2.2; `PF2/discr.pdf` pp. 1–4; `Literatura/Úvod do počítačových simulací.pdf` |
+| 02 | mechanics_statphys | Stickler, MD and statistical-mechanics chapters; Scherer ch. 16 |
+| 03 | fields_continuum | `PF2/main.pdf` pp. 3–8; `PF2/cfd.pdf` |
+| 04 | compiled_vs_interpreted | `PF2/intro.pdf`; `PF2/cfd.pdf` ("Programming Languages"); <http://kfe.fjfi.cvut.cz/~kucharik/edu/UNIX/> |
+| 05 | chaos_nonlinear | Scherer ch. 22.1 (§22.1.1–22.1.5); Feigenbaum, J. Stat. Phys. 19 (1978) 25; Lorenz, J. Atmos. Sci. 20 (1963) 130 |
+| 06 | md_potentials_verlet | Scherer §13.11, §15.2, §16.1; Stickler MD ch.; `2025/lekce2.pptx`; `Literatura/MD1final.pdf`, `MD2final.pdf`, *Molecular Simulations: Fundamentals and Practice*; `2025/Priklady/LJMD.ipynb`, `Verlet.ipynb` |
 | 07 | md_thermostats_rdf | Scherer §16.1.2–16.1.4; `2025/lekce2.pptx`, `lekce4.pptx`; `2025/Priklady/Metropolis/radialDistribution.m` |
 | 08 | monte_carlo_sampling | Scherer ch. 9.1–9.3; `2025/lekce3.pptx`; `Literatura/Monte Carlo/MC.pdf`, `MC2Final.pdf`; `2025/Priklady/mcint.ipynb` |
 | 09 | metropolis_markov | Scherer §9.3.7, §16.2 (Ising); `2025/lekce4.pptx`; `2025/Priklady/Metropolis/*.m`, `Ising/*.m` |
@@ -51,11 +56,13 @@ Original source of the PF2 material: <http://kfe.fjfi.cvut.cz/~kucharik/edu/PF2/
 | 18 | lagrangian_hydro | `PF2/main.pdf`; `PF2/lagr_stag.m`; Caramana, Burton, Shashkov & Whalen, *The construction of compatible hydrodynamics algorithms utilizing conservation of total energy*, JCP 146 (1998) 227 |
 | 19 | ale_remap | `PF2/main.pdf`; `PF2/rezone.m`, `remap.m`, `reconstruct.m` |
 | 20 | multimaterial | `PF2/main.pdf`; Youngs, *Time-dependent multi-material flow with large fluid distortion* (1982); Dyadechko & Shashkov, moment-of-fluid interface reconstruction |
-| 21 | physics_models | `PF2/main.pdf` — laser absorption, heat conductivity, equations of state, phase transitions |
-| 22 | neural_networks | `2025/lekce10.pptx` |
-| 23 | pinns | `2025/lekce10.pptx`; Raissi, Perdikaris & Karniadakis, *Physics-informed neural networks*, JCP 378 (2019) 686 |
-| 24 | genetic_expert | `2025/lekce10.pptx` |
-| 25 | kriging_interpolation | `2025/lekce11.pptx` — kriging, IDW, variograms |
+| 21 | physics_models | `PF2/main.pdf` slides 37–43 — laser absorption, heat conductivity, equations of state, phase transitions. Spitzer & Härm, Phys. Rev. 89 (1953) 977. **Note:** the slide's conductivity formula is Gaussian; in SI it needs (4πε₀)² — see `21` §2 |
+| 22 | neural_networks | `2025/lekce10.pptx`; MIT 6.S191, <http://introtodeeplearning.com> (the course the slides draw on); Rumelhart, Hinton & Williams, Nature 323 (1986) 533 |
+| 23 | pinns | `2025/lekce10.pptx` (PINN **and SINDy**); Raissi, Perdikaris & Karniadakis, *Physics-informed neural networks*, JCP 378 (2019) 686; Brunton, Proctor & Kutz, PNAS 113 (2016) 3932 (SINDy) |
+| 24 | genetic_expert | `2025/lekce10.pptx` (AI methods); the GA and expert-system topics come from the state-exam list, not the deck — see `INDEX.md`. Holland, *Adaptation in Natural and Artificial Systems*, 1975; Huba, *NRL Plasma Formulary*, 2019 (the §8 rule base) |
+| 25 | kriging_gp | `2025/lekce11.pptx` — kriging history, variogram, IDW comparison, ordinary kriging, Gaussian processes; Rasmussen & Williams, *Gaussian Processes for Machine Learning*, MIT Press 2006; van Wynsberghe, <https://github.com/cvanwynsberghe/tds-kriging> (the worked example the slides link to) |
+| 27 | cell_centred_hydro | the state-exam Q10 wording ("staggered **a cell-centered**"); not in `PF2/main.pdf`, which derives the staggered scheme only. Despres & Mazeran, Arch. Ration. Mech. Anal. 178 (2005) 327 (GLACE); Maire, Abgrall, Breil & Ovadia, SIAM J. Sci. Comput. 29 (2007) 1781 (EUCCLHYD); Dukowicz, JCP 61 (1985) 119 (the acoustic nodal solver) |
+| 26 | bayesian_optimisation | `2025/lekce11.pptx` — acquisition functions PI / EI / LCB, exploration vs exploitation; Jones, Schonlau & Welch, *Efficient global optimization of expensive black-box functions*, J. Global Opt. 13 (1998) 455; Shahriari et al., Proc. IEEE 104 (2016) 148 |
 
 ## General course literature
 

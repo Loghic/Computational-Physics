@@ -6,6 +6,8 @@ from .mesh import (PolyMesh, aspect_ratios, cell_centroids, cell_condition,
                    grid_kershaw, grid_random, grid_ring, grid_salzmann, grid_tangled,
                    grid_uniform, mesh_condition, polygon_area, polygon_centroid,
                    triangle_condition)
+from .cch import (CellCentredState, acoustic_nodal_solver, cch_init, cch_solve, cch_step,
+                  cch_timestep)
 from .lagrange import (LagrangianState, kuropatenko, lagrangian_init, lagrangian_solve,
                        lagrangian_step, lagrangian_timestep)
 from .ale import (TEST_FUNCTIONS, barth_jespersen, cell_averages, eval_reconstruction,
@@ -33,6 +35,8 @@ __all__ = [
     "polygon_area", "polygon_centroid", "triangle_condition",
     "LagrangianState", "kuropatenko", "lagrangian_init", "lagrangian_solve",
     "lagrangian_step", "lagrangian_timestep",
+    "CellCentredState", "acoustic_nodal_solver", "cch_init", "cch_solve", "cch_step",
+    "cch_timestep",
     "TEST_FUNCTIONS", "barth_jespersen", "cell_averages", "eval_reconstruction",
     "orthogonality", "reconstruct_slopes", "remap_1d", "remap_errors",
     "remap_intersection", "remap_swept", "rezone_laplace_1d", "rezone_laplace_2d",

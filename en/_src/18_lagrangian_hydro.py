@@ -23,7 +23,9 @@
 # **Read before:** `16_euler_equations` (the system, the Riemann problem, the exact
 # solution used as the yardstick here), `17_unstructured_meshes` §2 (what a moving mesh
 # costs), `02_mechanics_statphys` §3 (why symplectic-style staggering in time matters).
-# **Next:** `19_ale_remap` fixes the mesh when it deforms too far.
+# **Next:** `19_ale_remap` fixes the mesh when it deforms too far; `27_cell_centred_hydro`
+# is the other discretisation of this same frame, and compares against this notebook
+# measurement by measurement.
 
 # %%
 from dataclasses import replace
@@ -495,6 +497,12 @@ for u_p in (0.5, 1.0, 2.0):
 # | Cost per step | Riemann solve per face | 6 array operations |
 # | Survives large deformation | yes, trivially | **no** — this is the whole problem |
 # | Resolution follows | the mesh you chose | **the material**, automatically |
+#
+# **The other way to discretise this frame.** Everything above puts velocity on the nodes.
+# Notebook `27` puts it in the cells and takes the mesh velocity from a Riemann solver at
+# each node instead — which needs no artificial viscosity at all, gets total energy
+# conservation from flux form rather than from the §2 identity, and costs a factor of four
+# in accuracy on this very problem. It is the other half of the exam question.
 #
 # The last row is an underrated advantage: a Lagrangian mesh automatically refines where
 # material is compressed, which is usually where the physics is. The row above it is why
