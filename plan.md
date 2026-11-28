@@ -1,16 +1,15 @@
 # Worklist
 
-English `00`-`21` are done (22 notebooks), plus `cpp/` and 32 modules in `shared/cfphys/`.
+English `00`-`26` are done (27 notebooks), plus `cpp/` and 40 files in `shared/cfphys/`.
 Czech is done to `09` (10 notebooks). Per Loghi's redirect, all English notebooks come
 first, then the Czech translations. What is left:
 
-## Wave 6 — data-driven (English)
-- [ ] `22_neural_networks`, `23_pinns`, `24_genetic_expert`, `25_kriging_interpolation`
-
 ## Czech translations
-- [ ] `10`-`21` (and `22`-`25` once wave 6 lands). `check_parity.py` enforces identical
+- [ ] `10`-`26`. `check_parity.py` enforces identical
       filename sets, cell layouts and byte-identical code cells; only prose differs.
-      Terminology comes from `refs/PF2/discr_cz.pdf` and `cfd_cz.pdf`, not invented.
+      Terminology comes from `refs/PF2/discr_cz.pdf` and `cfd_cz.pdf`, not invented. For
+      `22`-`26` the Czech terms are in `refs/2025/lekce10.pptx` and `lekce11.pptx`, which
+      are already in Czech (variogram, akvizicni funkce, preuceni, ...).
 
 ## Wave 7 — wiring
 - [ ] Fill in `INDEX.md` and `references.md` for every notebook
@@ -21,6 +20,15 @@ first, then the Czech translations. What is left:
       fyziky" needs pasting in before it can be mapped.
 
 ## Later
+- `23` needs torch and takes ~2.5 min to build; `26` is similar. If the full-tree build gets
+  annoying, `build.py --no-exec` skips execution.
+- Wave 6 deviated from the original roster, with Loghi's agreement: the plan had four
+  notebooks and no `26`. `lekce10` has no genetic-algorithm content (that came from the
+  pasted topic list, which is kept as `24`) but does cover SINDy, now `23` S8; `lekce11`
+  runs well past kriging into Gaussian processes (`25`) and Bayesian optimisation (`26`).
+- Still unused from `lekce10`: autoencoders / encoder-decoder, and transfer learning. Both
+  are listed there as "several interesting concepts in physics" rather than taught, so they
+  are a candidate appendix to `22` rather than notebooks.
 - 1D Lagrangian hydrodynamics as a second C++ program (`refs/PF2/lagr_stag.m` is the
   reference). Pick up if `lj_md.cpp` turns out too small for the profiling demos.
 - Meep as a real-world FDTD appendix to `15` (`refs/2025/lekce9.pptx`).
